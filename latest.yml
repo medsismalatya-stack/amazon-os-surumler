@@ -1,8 +1,8 @@
-version: 1.6.24
+version: 1.6.25
 files:
-  - url: AMAZON-OS-Kurulum-1.6.24.exe
-    sha512: kig7S6m20WSzN8y89MYSwjTTeMvzLIShUySQCLo/Ajyz7wQ/JAQHG4hq/kp/woW5yGc20pS6GQpfYAFVKfzOJg==
-    size: 82458583
-path: AMAZON-OS-Kurulum-1.6.24.exe
-sha512: kig7S6m20WSzN8y89MYSwjTTeMvzLIShUySQCLo/Ajyz7wQ/JAQHG4hq/kp/woW5yGc20pS6GQpfYAFVKfzOJg==
-releaseDate: '2026-12-05T21:34:49.003Z'
+  - url: AMAZON-OS-Kurulum-1.6.25.exe
+    sha512: spPkloxOI9hX7YAi0Vz/uJ90UbBtyJ7tvAF4lLH7MsTDhFOxqq2hRr4eR3FICu6Ux/bFiuYOO94hxTshAirIxg==
+    size: 82440424
+path: AMAZON-OS-Kurulum-1.6.25.exe
+sha512: spPkloxOI9hX7YAi0Vz/uJ90UbBtyJ7tvAF4lLH7MsTDhFOxqq2hRr4eR3FICu6Ux/bFiuYOO94hxTshAirIxg==
+releaseDate: '2026-12-06T08:31:29.709Z'
