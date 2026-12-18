@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--
+  K7 (1.6.53): Telegram düğmesi yalnız https adres açabildiği için köprü — ?ac=yorum&asin=<ASIN> → amazonos://yorum?asin=<ASIN>
+  (AMAZON OS masaüstü programı açılır, o ürünün yorum geçmişi penceresi gösterilir). Veri / anahtar / çerez yok; yalnız biçim denetimi
+  (src/core/app-link ile aynı: ac ∈ {yorum, kart}, ASIN B0 + 8 büyük harf / rakam). Program kendiliğinden hiçbir şey kaydetmez.
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMAZON OS · programda aç</title>
+<style>body{font-family:system-ui,sans-serif;max-width:520px;margin:40px auto;padding:0 16px;color:#222}a{color:#0b5cad}.muted{color:#777;font-size:14px}</style>
+</head>
+<body>
+<h2>AMAZON OS</h2>
+<p id="m">Program açılıyor…</p>
+<p class="muted" id="h"></p>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var ac = q.get('ac'), asin = q.get('asin') || '';
+  var ok = (ac === 'yorum' || ac === 'kart') && /^B0[A-Z0-9]{8}$/.test(asin);
+  var m = document.getElementById('m'), h = document.getElementById('h');
+  if (!ok) { m.textContent = 'Bağlantı geçersiz.'; return; }
+  var url = 'amazonos://' + ac + '?asin=' + asin;
+  m.innerHTML = '';
+  var a = document.createElement('a'); a.href = url; a.textContent = asin + ' · ' + (ac === 'yorum' ? 'yorum geçmişini programda aç' : 'ürün kartını programda aç');
+  m.appendChild(a);
+  h.textContent = 'Program kendiliğinden açılmazsa bağlantıya tıklayın. Yalnız AMAZON OS kurulu bilgisayarda çalışır (telefonda açılmaz).';
+  location.href = url;
+})();
+</script>
+</body>
+</html>
